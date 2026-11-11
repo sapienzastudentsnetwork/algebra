@@ -16,35 +16,35 @@
         </tr>
         <tr>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+1%22"> 1 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+1%22"> 1 </a>
           </td>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+2%22"> 2 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+2%22"> 2 </a>
           </td>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+3%22"> 3 </a>
-          </td>
-        </tr>
-        <tr>
-          <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+4%22"> 4 </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+5%22"> 5 </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+6%22"> 6 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+3%22"> 3 </a>
           </td>
         </tr>
         <tr>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+7%22"> 7 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+4%22"> 4 </a>
           </td>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+8%22"> 8 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+5%22"> 5 </a>
           </td>
           <td align="center">
-            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+9%22"> 9 </a>
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+6%22"> 6 </a>
+          </td>
+        </tr>
+        <tr>
+          <td align="center">
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+7%22"> 7 </a>
+          </td>
+          <td align="center">
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+8%22"> 8 </a>
+          </td>
+          <td align="center">
+            <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+9%22"> 9 </a>
           </td>
         </tr>
       </table>
@@ -63,23 +63,26 @@
                 <td align="center"> 2026 </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%229+gennaio+2026+%28esercitazione%29+%5BA-L%5D%22"> 9 </a> - 
-                    <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%2219+gennaio+2026+%5BA-L%5D%22"> 19 </a>  Gennaio </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%229+gennaio+2026+%28esercitazione%29+%5BA-L%5D%22"> 9 </a> - 
+                    <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%2219+gennaio+2026+%5BA-L%5D%22"> 19 </a>  Gennaio </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%2218+febbraio+2026+%5BA-L%5D%22"> 18 Febbraio </a> </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%2218+febbraio+2026+%5BA-L%5D%22"> 18 Febbraio </a> </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%228+aprile+2026+%5BA-L%5D%22"> 8 Aprile </a>  </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%228+aprile+2026+%5BA-L%5D%22"> 8 Aprile </a>  </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%2212+giugno+2026+%5BA-L%5D%22"> 12 Giugno </a> </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%2212+giugno+2026+%5BA-L%5D%22"> 12 Giugno </a> </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%2216+luglio+2026+%5BA-L%5D%22"> 16 Luglio </a> </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%2216+luglio+2026+%5BA-L%5D%22"> 16 Luglio </a> </td>
               </tr>
               <tr>
-                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%223+settembre+2026+%5BA-L%5D%22"> 3 Settembre </a> </td>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%223+settembre+2026+%5BA-L%5D%22"> 3 Settembre </a> </td>
+              </tr>
+              <tr>
+                <td align="center"> <a href="https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%223+novembre+2026+%5BA-L%5D%22"> 3 Novembre </a> </td>
               </tr>
             </table>
           </td>
@@ -91,11 +94,11 @@
 
 ## 🗃️ Argomenti
 
-1. algebra elementare [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=is%3Aopen+category%3A%22Esami+A-L%22+label%3A%22algebra+elementare%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=is%3Aopen+label%3A%22algebra+elementare%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [2](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+2%22), [3](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+3%22) e [4](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+4%22)
+1. algebra elementare [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=category%3A%22Esami+A-L%22+label%3A%22algebra+elementare%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=label%3A%22algebra+elementare%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [2](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+2%22), [3](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+3%22) e [4](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+4%22)
 
-2. teoria dei gruppi [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=is%3Aopen+category%3A%22Esami+A-L%22+label%3A%22teoria+dei+gruppi%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=is%3Aopen+label%3A%22teoria+dei+gruppi%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [1](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+1%22), [5](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+5%22) e [6](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+6%22)
+2. teoria dei gruppi [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=category%3A%22Esami+A-L%22+label%3A%22teoria+dei+gruppi%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=label%3A%22teoria+dei+gruppi%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [1](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+1%22), [5](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+5%22) e [6](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+6%22)
 
-3. algebra lineare [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=is%3Aopen+category%3A%22Esami+A-L%22+label%3A%22algebra+lineare%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=is%3Aopen+label%3A%22algebra+lineare%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [7](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+7%22), [8](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+8%22) e [9](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=is%3Aopen+label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+9%22)
+3. algebra lineare [[esami](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esami-a-l?discussions_q=category%3A%22Esami+A-L%22+label%3A%22algebra+lineare%22)] [[esercizi](https://github.com/sapienzastudentsnetwork/algebra/discussions/categories/esercizi-a-l?discussions_q=label%3A%22algebra+lineare%22+category%3A%22Esercizi+A-L%22)], raggruppati principalmente nel foglio [7](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+7%22), [8](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+8%22) e [9](https://github.com/sapienzastudentsnetwork/algebra/discussions?discussions_q=label%3A%22%5BA-L%5D+%282025%2F26%29+Foglio+9%22)
 
 ## 🛠️ Risorse
 
